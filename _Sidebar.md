@@ -8,4 +8,5 @@
     * Lachnospiraceae
       * [*NK4A136 group*](./Lachnospiraceae-NK4A136-group)
     * [Lactobacillaceae](./Lactobacillaceae)
-      * *Lactobacillus*
+      * [*Lactobacillus*](./Lactobacillus)
+        * [*Lactobacillus murinus*](./Lactobacillus-murinus)
