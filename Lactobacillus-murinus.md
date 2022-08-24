@@ -42,3 +42,8 @@ Interestingly, they also significantly increased the lifespan and brood size of 
 
 In a murine model of *Mycobacterium tuberculosis* infection, intranasal (but not intragastric) administration of *L. murinus* (strain CNCM I-5314) increased the presence of lung Th17 cells and of a regulator T cells (Treg) subset known as RORγt+ Tregs [(Bernard-Raichon 2021)](https://pubmed.ncbi.nlm.nih.gov/34479945/). In particular, *L. murinus* increased the expansion of these lung leukocytes, suggesting a local rather than systemic effect. 
 Resident Th17 and RORγt+ Tregs display an immunosuppressive phenotype that is accentuated by *L. murinus*. Despite the well-known ability of *M. tuberculosis* to module lung immunity, the immunomodulatory effect of *L. murinus* was dominant, as both Th17 and RORγt+ Tregs cells were still highly increased in the lung at 42 days post-infection. Importantly, *L. murinus* resulted in reduction of pulmonary inflammation without increasing *M. tuberculosis* burden [(Bernard-Raichon 2021)](https://pubmed.ncbi.nlm.nih.gov/34479945/).
+
+## See also
+
+* [Lactobacillaceae](./Lactobacillaceae)
+* [*Lactobacillus*](./Lactobacillus)
