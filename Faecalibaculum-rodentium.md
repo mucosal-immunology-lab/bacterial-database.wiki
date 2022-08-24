@@ -2,9 +2,9 @@
 
 | Bacterial Information | Value |
 |---|---|
+| Taxonomy level | Species |
 | NCBI Taxonomy ID | [1702221](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1702221) |
 | Phylum | Firmicutes |
-| Class | Erysipelotrichia |
 | Family | Erysipelotrichaceae |
 | Genus | *Faecalibaculum* |
 | Gram stain | Gram-positive |

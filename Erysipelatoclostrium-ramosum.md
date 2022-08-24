@@ -2,10 +2,10 @@
 
 | Bacterial Information | Value |
 |---|---|
+| Taxonomy level | Species |
 | NCBI Taxonomy ID | [1547](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=1547&lvl=3&lin=f&keep=1&srchmode=1&unlock) |
 | Alternative names | *Clostridium ramosum* |
 | Phylum | Firmicutes |
-| Class | Erysipelotrichia |
 | Family | Erysipelotrichaceae |
 | Genus | *Erysipelatoclostridium* |
 | Gram stain | Gram-positive |

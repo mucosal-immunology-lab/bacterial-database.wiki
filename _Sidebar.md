@@ -5,3 +5,5 @@
         * [*Faecalibaculum rodentium*](./Faecalibaculum-rodentium)
       * *Erysipelatoclostridium*
         * [*Erysipelatoclostridium ramosum*](./Erysipelatoclostrium-ramosum)
+    * Lachnospiraceae
+      * [*NK4A136 group*](./Lachnospiraceae-NK4A136-group)
