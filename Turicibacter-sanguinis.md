@@ -3,7 +3,7 @@
 | Bacterial Information | Value |
 |---|---|
 | Taxonomy level | Species |
-| NCBI Taxonomy ID | [1622](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=1622&lvl=3&lin=f&keep=1&srchmode=1&unlock) |
+| NCBI Taxonomy ID | [154288](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=154288&lvl=3&lin=f&keep=1&srchmode=1&unlock) |
 | Phylum | Firmicutes |
 | Family | Turicibacteraceae |
 | Genus | *Turicibacter* |
