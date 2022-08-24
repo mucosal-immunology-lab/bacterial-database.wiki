@@ -13,3 +13,7 @@
     * Turicibacteraceae
       * [*Turicibacter*](./Turicibacter)
         * [*Turicibacter sanguinis*](./Turicibacter-sanguinis)
+  * Bacteroidota (Bacteroidetes)
+    * Bacteroidaceae
+      * *Bacteroides*
+        * [*Bacteroides acidifaciens*](./Bacteroides-acidifaciens)
