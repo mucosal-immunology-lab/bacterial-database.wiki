@@ -12,7 +12,13 @@
 | Oxygen requirements | Strictly anaerobic |
 | Spore-forming | No |
 | Motile | No |
-| Image | <img src="./assets/erysipelatoclostridium-ramosum/e-ramosum.png" width=128px> |
+| Image | <img src="./assets/erysipelatoclostridium-ramosum/e-ramosum.png" height=160px> |
+
+## Table of Contents
+
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Serotonin and obesogenic potential](#serotonin-and-obesogenic-potential)
 
 ## Overview
 

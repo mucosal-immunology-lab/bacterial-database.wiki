@@ -11,7 +11,14 @@
 | Oxygen requirements | Strictly anaerobic |
 | Spore-forming | No |
 | Motile | No |
-| Image | <img src="./assets/faecalibaculum-rodentium/f-rodentium.jpeg" width=128px> |
+| Image | <img src="./assets/faecalibaculum-rodentium/f-rodentium.jpeg" height=160px> |
+
+## Table of Contents
+
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Tumourigenesis](#tumourigenesis)
+    - [Dietary Fat](#dietary-fat)
 
 ## Overview
 
