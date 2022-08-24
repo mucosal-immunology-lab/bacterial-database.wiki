@@ -2,6 +2,6 @@
   * Bacillota (Firmicutes)
     * Erysipelotrichaceae
       * *Faecalibaculum*
-        * [*Faecalibaculum rodentium*](./Faecalibaculum-rodentium.md)
+        * [*Faecalibaculum rodentium*](./Faecalibaculum-rodentium)
       * *Erysipelatoclostridium*
-        * [*Erysipelatoclostridium ramosum*](./Erysipelatoclostrium-ramosum.md)
+        * [*Erysipelatoclostridium ramosum*](./Erysipelatoclostrium-ramosum)
