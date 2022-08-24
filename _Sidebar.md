@@ -7,3 +7,5 @@
         * [*Erysipelatoclostridium ramosum*](./Erysipelatoclostrium-ramosum)
     * Lachnospiraceae
       * [*NK4A136 group*](./Lachnospiraceae-NK4A136-group)
+    * [Lactobacillaceae](./Lactobacillaceae)
+      * *Lactobacillus*
