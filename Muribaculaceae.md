@@ -22,3 +22,6 @@ Muribaculaceae are Gram-negative, non-motile, mesophilic, and non-sporulating ba
 ## See also
 
 * [*Duncaniella*](./Duncaniella)
+* [*Duncaniella freteri*](./Duncaniella-freteri)
+* [*Duncaniella muris*](./Duncaniella-muris)
+* [*Heminiphilus*](./Heminiphilus)
