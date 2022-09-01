@@ -24,3 +24,5 @@
         * [*Duncaneilla muris*](./Duncaniella-muris)
       * [*Heminiphilus*](./Heminiphilus)
         * [*Heminiphilus faecis*](./Heminiphilus-faecis)
+      * [*Muribaculum*](./Muribaculum)
+        * [*Muribaculum intestinale*](./Muribaculum-intestinale)
