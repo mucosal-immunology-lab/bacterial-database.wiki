@@ -5,7 +5,7 @@
 | Taxonomy level | Genus |
 | NCBI Taxonomy ID | [1578](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=1578&lvl=3&lin=f&keep=1&srchmode=1&unlock) |
 | Phylum | Firmicutes |
-| Family | Lactobacillaceae |
+| Family | [Lactobacillaceae](./Lactobacillaceae.md) |
 | Gram stain | Gram-positive |
 | Oxygen requirements | Aerotolerant anaerobic or microaerophilic |
 | Spore-forming | No |

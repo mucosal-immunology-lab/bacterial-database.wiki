@@ -20,6 +20,7 @@
     - [Obesity and Type 2 Diabetes](#obesity-and-type-2-diabetes)
     - [Neurology](#neurology)
     - [Autoimmunity](#autoimmunity)
+  - [See also](#see-also)
 
 ## Overview
 
@@ -53,3 +54,7 @@ In a mice model of chronic social defeated stress (CSDS) to study depressive beh
 ### Autoimmunity
 
 Lee *et al.* have demonstrated lower relative abundance of *Bacteroides* and *Bifidobacterium*, including *B. acidifaciens* in rheumatoid arthritis patients, but increased relative abundance in patients with osteoarthritis [(Lee 2019)](https://pubmed.ncbi.nlm.nih.gov/31557878/).
+
+## See also
+
+* [*Bacteroides caecimuris*](./Bacteroides_caecimuris)

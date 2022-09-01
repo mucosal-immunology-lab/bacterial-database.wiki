@@ -17,3 +17,10 @@
     * Bacteroidaceae
       * *Bacteroides*
         * [*Bacteroides acidifaciens*](./Bacteroides-acidifaciens)
+        * [*Bacteroides caecimuris*](./Bacteroides_caecimuris)
+    * [Muribaculaceae](./Muribaculaceae)
+      * [*Duncaniella*](./Duncaniella)
+        * [*Duncaniella freteri*](./Duncaniella-freteri)
+        * [*Duncaneilla muris*](./Duncaniella-muris)
+      * [*Heminiphilus*](./Heminiphilus)
+        * [*Heminiphilus faecis*](./Heminiphilus-faecis)
