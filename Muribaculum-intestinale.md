@@ -14,6 +14,11 @@
 
 ## Table of Contents
 
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Dietary sugar](#dietary-sugar)
+  - [See also](#see-also)
+
 ## Overview
 
 These bacteria are strictly anaerobic, and positive for &alpha;-galactosidase, &beta;-galactosidase, N-acetyl-&beta;-D-glucosamidase, alkaline phosphatase, leucyl glycine arylamidase and alanine arylamidase [(Lagkouvardos 2016)](https://pubmed.ncbi.nlm.nih.gov/27670113/). Galactose can be degraded to form &beta;-D-glucose-6-phosphate. Pectin can be depolymerised to D-galactopyranuronate. The main cellular fatty acids are anteiso-C<sub>15:0</sub> (59.9%), C<sub>16:0 3-OH</sub> (8.3%), iso-C<sub>15:0</sub> (5.6%), C<sub>14:0</sub> (3.9%) and C<sub>15:0 3-OH</sub> (3.3%). Meso-diaminopimelic acid is absent.
