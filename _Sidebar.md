@@ -17,7 +17,7 @@
     * Bacteroidaceae
       * *Bacteroides*
         * [*Bacteroides acidifaciens*](./Bacteroides-acidifaciens)
-        * [*Bacteroides caecimuris*](./Bacteroides_caecimuris)
+        * [*Bacteroides caecimuris*](./Bacteroides-caecimuris)
     * [Muribaculaceae](./Muribaculaceae)
       * [*Duncaniella*](./Duncaniella)
         * [*Duncaniella freteri*](./Duncaniella-freteri)
