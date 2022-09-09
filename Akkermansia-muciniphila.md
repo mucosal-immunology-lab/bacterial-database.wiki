@@ -17,10 +17,15 @@
 
   - [Overview](#overview)
   - [Biological information](#biological-information)
+    - [Detection](#detection)
     - [Probiotic effects](#probiotic-effects)
     - [Asthma and airway hyper-reactivity](#asthma-and-airway-hyper-reactivity)
       - [Human](#human)
       - [Mouse](#mouse)
+    - [Gastrointestinal pathologies](#gastrointestinal-pathologies)
+    - [Dietary Fat and Obesity](#dietary-fat-and-obesity)
+      - [*A. muciniphila* and obesity in humans](#a-muciniphila-and-obesity-in-humans)
+      - [Administration in mice induces lean phenotype and corrects metabolic disorders](#administration-in-mice-induces-lean-phenotype-and-corrects-metabolic-disorders)
   - [See also](#see-also)
 
 ## Overview
