@@ -18,5 +18,4 @@ Verrucomicrobiota are a small group of Gram-negative bacteria, typically isolate
 
 ## See also
 
-* [*Akkermansia*](./Akkermansia)
 * [*Akkermansia muciniphila*](./Akkermansia-muciniphila)
