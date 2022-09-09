@@ -1,0 +1,39 @@
+# *Akkermansia muciniphila*
+
+| Bacterial Information | Value |
+|---|---|
+| Taxonomy level | Species |
+| NCBI Taxonomy ID | [239934](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=239934&lvl=3&lin=f&keep=1&srchmode=1&unlock) |
+| Phylum | [Verrucomicrobiota](./Verrucomicrobiota) |
+| Family | Akkermansiaceae |
+| Genus | *Akkermansia* |
+| Gram stain | Gram-negative |
+| Oxygen requirements | Strictly anaerobic |
+| Spore-forming | No |
+| Motile | No |
+| Image | <img src="./assets/akkermansia/a-muciniphila.png" height=160px> |
+
+## Table of Contents
+
+## Overview
+
+Cells are oval-shaped, non-motile, and stain Gram-negative. They are strictly anaerobic and chemo-organotrophic, as well as being mucolytic in pure culture.
+
+*A. muciniphila* possess all characteristics of the genus. The long axis of single cells is 0.6 &ndash; 1.0&mu;m depending on growth substrate. Cells occur single, in pairs, in short chains, and in aggregates. Growth occurs at 20 &ndash; 40&deg;C (optimum, 37&deg;C) and at pH 5.5 &ndash; 8.0 (optimum, 6.5). 
+
+They are able to grow on gastric mucin, brain-heart infusion and Columbia media, and on N-acetylglucosamine, N-acetylgalactosamine and glucose when these three sugars are in the presence of (each at 2g/L) peptone, yeast extract, casitone and tryptone. Cellobiose, lactose, galactose, xylose, fucose, rhamnose, maltose, succinate, acetate, fumarate, butyrate, lactate, casitone, Casamino acids, tryptone, peptone, yeast extract, proline, glycine, aspartate, serine, threonine, and glutamate do not support growth.  *A. muciniphila* are also capable of using mucin as a source of carbon, nitrogen, and energy. Mucin fermentation is able to release free sulfate. In mucin media, cells are covered with filaments. Growth occurs without vitamins. Colonies appear white with a diameter of 0.7mm in soft agar mucin medium. It’s DNA G+C content is 47.6 mol%.
+
+## Biological information
+
+### Probiotic effects
+
+*A. muciniphila* reduces high-fat diet-induced body weight gain, fat mass gain, and glucose intolerance together with reinforcement of gut barrier function [(Everard 2013)](https://pubmed.ncbi.nlm.nih.gov/23671105/)[(Plovier 2016)](https://pubmed.ncbi.nlm.nih.gov/27892954/). Although killing the bacteria by using high pressure and temperature (i.e., autoclaving) completely abolished the effect of the bacteria [(Everard 2013)](https://pubmed.ncbi.nlm.nih.gov/23671105/), it was found that pasteurising Akkermansia actually enhanced its beneficial effects as compared to the live bacteria [(Plovier 2016)](https://pubmed.ncbi.nlm.nih.gov/27892954/).
+
+Two proteins have been identified that may contribute to this effect: Amuc_1100 and P9 [(Cani 2021)](https://pubmed.ncbi.nlm.nih.gov/34077715/):
+
+- Amuc_1100 is a thermostable protein, highly expressed on the outer membrane [(Plovier 2016)](https://pubmed.ncbi.nlm.nih.gov/27892954/), that activates Toll-like receptor 2 (TLR-2) and replicates most of the beneficial effects of the bacteria [(Plovier 2016)](https://pubmed.ncbi.nlm.nih.gov/27892954/)[(Wang 1988)](https://pubmed.ncbi.nlm.nih.gov/32169907/)[(Wang 2021)](https://pubmed.ncbi.nlm.nih.gov/33900345/), suggesting that even dead, *A. muciniphila* can still improve host health.
+- P9, and 84kDa protein, binds to specific proteins such as ICAM-2 to increase circulating glucagon-like peptide-1 (GLP-1) after glucose challenge [(Yoon 2021)](https://pubmed.ncbi.nlm.nih.gov/33820962/); GLP-1 activates the GLP-1 receptor on pancreatic beta cells and neurons in the brain to stimulate insulin release, inhibit glucagon release, and subsequently lower blood glucose. In addition, it was found that Akkermansia increases IL-6 expression in the ileum and colon of mice [(Yoon 2021)](https://pubmed.ncbi.nlm.nih.gov/33820962/). Given that IL-6 dose-dependently increases GLP-1 *in vitro*, it has been hypothesised that Akkermansia could also act through an IL-6-GLP-1-signaling axis; IL-6 knockout mice failed to respond to P9-induced GLP-1 secretion and a GLP-1 receptor antagonist abolished the effects of P9 on thermogenesis [(Yoon 2021)](https://pubmed.ncbi.nlm.nih.gov/33820962/).
+
+The combined effect of SCFAs produced by *A. muciniphila* (via GPR-41/43 on intestinal L cells), Amuc_1100 (via TLR-2 on macrophages/intestinal epithelial cells, and subsequent IL-6 production and stimulation of L cells), and P9 (via ICAM-2 on L cells) is to increase gut barrier immunity and thermogenesis, while decreasing body weight, fat mass, and blood glucose levels [(Cani 2021)](https://pubmed.ncbi.nlm.nih.gov/34077715/).
+
+## See also

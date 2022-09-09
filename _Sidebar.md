@@ -26,3 +26,7 @@
         * [*Heminiphilus faecis*](./Heminiphilus-faecis)
       * [*Muribaculum*](./Muribaculum)
         * [*Muribaculum intestinale*](./Muribaculum-intestinale)
+  * [Verrucomicrobiota](./Verrucomicrobiota)
+    * Akkermansiaceae
+      * *Akkermansia*
+        * [*Akkermansia muciniphila*](./Akkermansia-muciniphila)
