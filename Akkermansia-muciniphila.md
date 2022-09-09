@@ -36,6 +36,29 @@ Two proteins have been identified that may contribute to this effect: Amuc_1100 
 
 The combined effect of SCFAs produced by *A. muciniphila* (via GPR-41/43 on intestinal L cells), Amuc_1100 (via TLR-2 on macrophages/intestinal epithelial cells, and subsequent IL-6 production and stimulation of L cells), and P9 (via ICAM-2 on L cells) is to increase gut barrier immunity and thermogenesis, while decreasing body weight, fat mass, and blood glucose levels [(Cani 2021)](https://pubmed.ncbi.nlm.nih.gov/34077715/).
 
+### Asthma and airway hyper-reactivity
+
+#### Human
+
+Disease severity in adult asthma patients has been negatively correlated with faecal *A. muciniphila* levels  [(Michalovich 2019)](https://pubmed.ncbi.nlm.nih.gov/31836714). 
+
+#### Mouse
+
+Daily oral gavage with *A. muciniphila* (~1 x 10<sup>8</sup> cells per dose) reduced airway inflammation in both acute (ovalbumin (OVA) or house dustmite (HDM)) and chronic (HDM for 3 weeks followed by a week of bacterial administration) mouse models of asthma (BALB/c mice; both wild-type and MyD88<sup>&ndash;/&ndash;</sup>)[(Michalovich 2019)](https://pubmed.ncbi.nlm.nih.gov/31836714).
+
+- **In acute OVA-initiated disease**: 
+  - The *A. muciniphila*-treated group showed marked reduction in BAL eosinophils compared to OVA alone. *Ex vivo* lung cells also showed reduced IL-4 and IL-5 secretion. 
+  - *A. muciniphila* treatment also resulted in altered lung tissue lymphocyte profiles: IL-4<sup>+</sup> and IFN-&gamma;<sup>+</sup> lymphocytes were reduced, while IL-10<sup>+</sup>Foxp3<sup>+</sup> (double-positive) lymphocytes were increased.
+  - Airway hyper-reactivity in response to methacholine was significantly reduced with *A. muciniphila* administration.
+  - Heat killed *A. muciniphila* or cell free supernatants from *A. muciniphila* cultures had no effect in the OVA model.
+- **In acute HDM-induced disease**:
+  - *A. muciniphila* treatment significantly reduced BAL inflammatory cell numbers, and was equally effective in both wild-type and MyD88<sup>&ndash;/&ndash;</sup> mice.
+- **In the chronic HDM model**: 
+  - *A. muciniphila* administration reduced numbers of innate and adaptive immune cells compared to HDM: eosinophils, neutrophils, monocytes, CD8<sup>+</sup> cells, NK cells, B cells, CD183<sup>+</sup> cells, CD183<sup>&ndash;</sup>CD196<sup>&ndash;</sup> cells, and CD196<sup>+</sup> cells.
+  - Re-challenged animals that received *A. muciniphila* during the resolution phase displayed reduced eosinophil response.
+
+Of note, *A. muciniphila* numbers in faeces increased 1,000 &ndash; 10,000 times in HDM-exposed mice, but it was not detected in the BAL samples from exposed animals.
+
 ## See also
 
 * [Verrucomicrobiota](./Verrucomicrobiota)
