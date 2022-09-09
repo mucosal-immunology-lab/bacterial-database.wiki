@@ -25,13 +25,19 @@
 
 ## Overview
 
-Cells are oval-shaped, non-motile, and stain Gram-negative. They are strictly anaerobic and chemo-organotrophic, as well as being mucolytic in pure culture.
+Cells are oval-shaped, non-motile, and stain Gram-negative. They are strictly anaerobic and chemo-organotrophic, as well as being mucolytic in pure culture. A recent study has however shown good survival upon exposure to atmospheric oxygen, so it could be classed as aerotolerant [(Reunanen 2015)](https://pubmed.ncbi.nlm.nih.gov/25795669/).
 
 *A. muciniphila* possess all characteristics of the genus. The long axis of single cells is 0.6 &ndash; 1.0&mu;m depending on growth substrate. Cells occur single, in pairs, in short chains, and in aggregates. Growth occurs at 20 &ndash; 40&deg;C (optimum, 37&deg;C) and at pH 5.5 &ndash; 8.0 (optimum, 6.5). 
 
 They are able to grow on gastric mucin, brain-heart infusion and Columbia media, and on N-acetylglucosamine, N-acetylgalactosamine and glucose when these three sugars are in the presence of (each at 2g/L) peptone, yeast extract, casitone and tryptone. Cellobiose, lactose, galactose, xylose, fucose, rhamnose, maltose, succinate, acetate, fumarate, butyrate, lactate, casitone, Casamino acids, tryptone, peptone, yeast extract, proline, glycine, aspartate, serine, threonine, and glutamate do not support growth.  *A. muciniphila* are also capable of using mucin as a source of carbon, nitrogen, and energy. Mucin fermentation is able to release free sulfate. In mucin media, cells are covered with filaments. Growth occurs without vitamins. Colonies appear white with a diameter of 0.7mm in soft agar mucin medium. It’s DNA G+C content is 47.6 mol%.
 
+In addition to its mucin-degrading activity, *A. muciniphila* has been shown to have a role in stimulating mucin production [(Shin 2014)](https://pubmed.ncbi.nlm.nih.gov/23804561/)[(Lee 2014)](https://pubmed.ncbi.nlm.nih.gov/25038099/).
+
 ## Biological information
+
+### Detection
+
+*Akkermania muciniphila* is an almost ubiquitously detected member of the mammalian gastrointestinal (GI) tract, and constitutes 1 to 4% of the human faecal microbiota [(Collado 2007)](https://pubmed.ncbi.nlm.nih.gov/17933936/). It is routinely detected in mouse and rat faeces.
 
 ### Probiotic effects
 
@@ -66,6 +72,28 @@ Daily oral gavage with *A. muciniphila* (~1 x 10<sup>8</sup> cells per dose) red
   - Re-challenged animals that received *A. muciniphila* during the resolution phase displayed reduced eosinophil response.
 
 Of note, *A. muciniphila* numbers in faeces increased 1,000 &ndash; 10,000 times in HDM-exposed mice, but it was not detected in the BAL samples from exposed animals.
+
+### Gastrointestinal pathologies
+
+Reduction in *A. muciniphila* levels has been observed in ulcerative colitis (UC) and Crohn's disease (CD), both during clinically-active disease and remission [(Png 2010)](https://pubmed.ncbi.nlm.nih.gov/20648002/)[(Rajilić-Stojanović 2013)](https://pubmed.ncbi.nlm.nih.gov/23385241/).
+
+*A. muciniphila* has the capacity to adhere to Caco2 and HT-20 *in vitro* and result in strengthening of the intestinal barrier [(Reunanen 2015)](https://pubmed.ncbi.nlm.nih.gov/25795669/). It was also shown that cell concentrations of *A. muciniphila* 100-fold higher than *Escherichia coli* were required to elicit comparable production of IL-8 by enterocytes, highlighting a very low level of proinflammatory activity.
+
+### Dietary Fat
+
+Mice fed a high fat diet (HFD), obese mice, and mice with type 2 diabetes-like symptoms all exhibit lower abundance of *A. muciniphila* [(Kiilerich 2016)](https://pubmed.ncbi.nlm.nih.gov/27026084/)[(Nobel 2015)](https://pubmed.ncbi.nlm.nih.gov/26123276/)[(Cox 2014)](https://pubmed.ncbi.nlm.nih.gov/25126780/).
+
+#### Administration induces lean phenotype and corrects metabolic disorders
+
+Oral gavage with *A. muciniphila* (~ 2.1 x 10<sup>8</sup> per 0.2mL dose) for 4 weeks in a HFD mouse model of obesity normalised diet-induced endotoxaemia (serum LPS levels), adiposity, and expression of adipose tissue marker CD11c. It also reduced animal body weight and improved body composition (i.e. fat mass/lean mass ratio) without changse in food intake [(Everard 2013)](https://pubmed.ncbi.nlm.nih.gov/23671105). 
+
+- In addition, treatment with *A. muciniphila* completely reversed diet-induced fasting hyperglycaemia via a mechanism that was associated with a 40% reduction in hepatic glucose-6-phosphatase mRNA expression, suggesting a reduction in gluconeogenesis.
+- *A. muciniphila* also increased mRNA expression of markers for adipocyte differentiation and lipid oxidation without affecting those for lipogenesis suggesting a role in control of fat storage, adipose tissue metabolism, and glucose homeostasis. 
+- *A. muciniphila* has been associated with decreased monoacylglycerol lipase expression and increased endocannabinoid (acylglycerols) content in the ileum, which corresponded with improved barrier function and decreased metabolic inflammation [(Muccioli 2010)](https://pubmed.ncbi.nlm.nih.gov/20664638/). Levels of 2-phosphoglycerol, 2-oxoglutarate, and 2-arachidonoylglycerol were subsequently increased following oral gavage, supporting a link between *A. muciniphila* administration and intestinal levels of acylglycerols that are involved in glucose and intestinal homeostasis.
+  - It has been demonstrated previously that pharmacological inhibition of monoacylglycerol lipase reduced metabolic endotoxaemia and systemic inflammation, suggesting a direct link between acylglycerols and gut barrier function [(Alhouayek 2011)](https://pubmed.ncbi.nlm.nih.gov/21551239/).
+- Faecal IgA levels were unaffected by *A. muciniphila* treatment, suggesting gut barrier function is improved via another mechanism of epithelial signalling.
+
+
 
 ## See also
 
