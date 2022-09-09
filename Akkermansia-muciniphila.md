@@ -79,11 +79,19 @@ Reduction in *A. muciniphila* levels has been observed in ulcerative colitis (UC
 
 *A. muciniphila* has the capacity to adhere to Caco2 and HT-20 *in vitro* and result in strengthening of the intestinal barrier [(Reunanen 2015)](https://pubmed.ncbi.nlm.nih.gov/25795669/). It was also shown that cell concentrations of *A. muciniphila* 100-fold higher than *Escherichia coli* were required to elicit comparable production of IL-8 by enterocytes, highlighting a very low level of proinflammatory activity.
 
-### Dietary Fat
+### Dietary Fat and Obesity
 
 Mice fed a high fat diet (HFD), obese mice, and mice with type 2 diabetes-like symptoms all exhibit lower abundance of *A. muciniphila* [(Kiilerich 2016)](https://pubmed.ncbi.nlm.nih.gov/27026084/)[(Nobel 2015)](https://pubmed.ncbi.nlm.nih.gov/26123276/)[(Cox 2014)](https://pubmed.ncbi.nlm.nih.gov/25126780/).
 
-#### Administration induces lean phenotype and corrects metabolic disorders
+Levels of *A. muciniphila* in mice are inversely associated with inflammatory markers, lipid synthesis, and several plasma markers of insulin resistance, cardiovascular risk, and adiposity [(Schneeberger 2015)](https://pubmed.ncbi.nlm.nih.gov/26563823/).
+
+#### *A. muciniphila* and obesity in humans
+
+It has been observed by qPCR that compared to normal-weight pregnant women, overweight pregnant women have reduced numbers of *Bifidobacterium*, *A. muciniphila*, and an increase in *Staphylococcus*, Enterobacteriaceae, and *Escherichia coli* [(Santacruz 2010)](https://pubmed.ncbi.nlm.nih.gov/20205964/).
+
+*A. muciniphila* has been shown significantly decreased in obese children compared to normal weight children (ages 4-5), coinciding with increased Enterobacteriaceae levels [(Karlsson 2012)](https://pubmed.ncbi.nlm.nih.gov/22546742/).
+
+#### Administration in mice induces lean phenotype and corrects metabolic disorders
 
 Oral gavage with *A. muciniphila* (~ 2.1 x 10<sup>8</sup> per 0.2mL dose) for 4 weeks in a HFD mouse model of obesity normalised diet-induced endotoxaemia (serum LPS levels), adiposity, and expression of adipose tissue marker CD11c. It also reduced animal body weight and improved body composition (i.e. fat mass/lean mass ratio) without changse in food intake [(Everard 2013)](https://pubmed.ncbi.nlm.nih.gov/23671105). 
 
