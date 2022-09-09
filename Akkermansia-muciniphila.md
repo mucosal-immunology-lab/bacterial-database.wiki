@@ -37,3 +37,5 @@ Two proteins have been identified that may contribute to this effect: Amuc_1100 
 The combined effect of SCFAs produced by *A. muciniphila* (via GPR-41/43 on intestinal L cells), Amuc_1100 (via TLR-2 on macrophages/intestinal epithelial cells, and subsequent IL-6 production and stimulation of L cells), and P9 (via ICAM-2 on L cells) is to increase gut barrier immunity and thermogenesis, while decreasing body weight, fat mass, and blood glucose levels [(Cani 2021)](https://pubmed.ncbi.nlm.nih.gov/34077715/).
 
 ## See also
+
+* [Verrucomicrobiota](./Verrucomicrobiota)
