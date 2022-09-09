@@ -3,7 +3,7 @@
 | Bacterial Information | Value |
 |---|---|
 | Taxonomy level | Species |
-| NCBI Taxonomy ID | [239934](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=239934&lvl=3&lin=f&keep=1&srchmode=1&unlock) |
+| NCBI Taxonomy ID | [239935](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=239935&lvl=3&lin=f&keep=1&srchmode=1&unlock) |
 | Phylum | [Verrucomicrobiota](./Verrucomicrobiota) |
 | Family | Akkermansiaceae |
 | Genus | *Akkermansia* |
