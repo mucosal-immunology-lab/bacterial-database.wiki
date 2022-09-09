@@ -15,6 +15,14 @@
 
 ## Table of Contents
 
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Probiotic effects](#probiotic-effects)
+    - [Asthma and airway hyper-reactivity](#asthma-and-airway-hyper-reactivity)
+      - [Human](#human)
+      - [Mouse](#mouse)
+  - [See also](#see-also)
+
 ## Overview
 
 Cells are oval-shaped, non-motile, and stain Gram-negative. They are strictly anaerobic and chemo-organotrophic, as well as being mucolytic in pure culture.
