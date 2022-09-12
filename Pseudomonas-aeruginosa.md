@@ -121,7 +121,7 @@ Overproduction of alginate, a polymer of D-mannuronate and L-glucuronate, enable
 * **ampC-mediated resistance to &beta;-lactams**:
   * All four &beta;-lactamase classes have been identified in *P. aeruginosa*.
     * Class C (cephalosporinase, encoded by *ampC*) and class D (oxacillanase, encoded by *poxB*) are encoded chromosomally.
-    * When AmpC is sufficiently increased, *P. aeruginosa* is resistance to nearly all &beta;-lactams, with the exception of the carbapenams [(Sanders 1986)](https://pubmed.ncbi.nlm.nih.gov/3490520/).
+    * When AmpC is sufficiently increased, *P. aeruginosa* is resistant to nearly all &beta;-lactams, with the exception of the carbapenams [(Sanders 1986)](https://pubmed.ncbi.nlm.nih.gov/3490520/).
     * Carbapenamase-mediated resistance in *P. aeruginosa* is an emerging concern however, with 10-30% of isolates in the United States displaying resistance [(Tenover 2022)](https://pubmed.ncbi.nlm.nih.gov/35240944/). This resistance is conferred by class A &beta;-lactamases KPC and GES and metallo-&beta;-lactamases IMP, NDM, SPM, and VIM, alongside class D OXA-48 enzymes.
 * **Aminoglycoside resistance**:
   * Resistance is conferred by acquired or chromosomal-encoded aminoglycoside-modifying enzymes (AMEs); these are typically common in *P. aeruginosa*, but interestingly uncommon in CF isolates [(Islam 2008)](https://pubmed.ncbi.nlm.nih.gov/19154484/).
