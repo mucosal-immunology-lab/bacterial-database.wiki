@@ -26,6 +26,11 @@
         * [*Heminiphilus faecis*](./Heminiphilus-faecis)
       * [*Muribaculum*](./Muribaculum)
         * [*Muribaculum intestinale*](./Muribaculum-intestinale)
+  * Proteobacteria
+    * gamma-Proteobacteria
+      * Pseudomonadaceae
+        * *Pseudomonas*
+          * [*Pseudomonas aeruginosa*](./Pseudomonas-aeruginosa)
   * [Verrucomicrobiota](./Verrucomicrobiota)
     * Akkermansiaceae
       * *Akkermansia*
