@@ -139,7 +139,7 @@ Overproduction of alginate, a polymer of D-mannuronate and L-glucuronate, enable
 *P. aeruginosa* has three quorum-sensing (QS) systems. There are two LuxI/LuxR-type systems (*las* and *rhl*) dependent on *N*-acyl homoserine lactones (AHLs), and a *Pseudomonas* quinolone signalling system (PQS). These QS systems are arranged hierarchically: the *las* system positively regulates the *rhl* and *pqs* systems, the *rhl* system negatively regulates the *pqs* system, and the *pqs* system autoinduces itself while simultaneously activating *rhl* expression. There are many additional regulators at the transcriptional, translational, and post-translational level [(Wu 2015)](https://www.sciencedirect.com/science/article/pii/B978012397169200041X#f0030). There are many traits controlled by the three QS systems, including virulence factor regulation, biofilm maturation, and motility.
 
 <div align="center">
-<img src="./assets/pseudomonas/p-aerugonisa-qs-systems.jpeg" width=75%>
+<img src="./assets/pseudomonas/p-aerugonisa-qs-systems.jpeg" width=60%>
 
 <kbd>[(Wu 2015)](https://www.sciencedirect.com/science/article/pii/B978012397169200041X#f0030)</kbd>
 </div>
