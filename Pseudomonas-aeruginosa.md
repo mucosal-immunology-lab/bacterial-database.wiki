@@ -15,6 +15,17 @@
 
 ## Table of Contents
 
+  - [Overview](#overview)
+    - [Pathogenesis](#pathogenesis)
+      - [Adhesins](#adhesins)
+      - [Secretion systems](#secretion-systems)
+      - [Secreted toxins and exoenzymes](#secreted-toxins-and-exoenzymes)
+      - [Injected toxins](#injected-toxins)
+      - [Mucoid phenotype conversion](#mucoid-phenotype-conversion)
+      - [Antibiotic resistance](#antibiotic-resistance)
+      - [Quorum-sensing regulation](#quorum-sensing-regulation)
+  - [Biological information](#biological-information)
+
 ## Overview
 
 *Pseudomonas aeruginosa* is a Gram-negative, rod-shaped bacterium that does not form spores. It is motile via a single polar flagellum (swimming/swarming motility) and also its type IV pili (twitching motility). *P. aeruginosa* grows well at 25 &ndash; 37&deg;C, and its ability to grow at 42&deg;C distinguishes it from other *Pseudomonas* species.
