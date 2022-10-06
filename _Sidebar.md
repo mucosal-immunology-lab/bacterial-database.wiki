@@ -31,6 +31,9 @@
       * Pseudomonadaceae
         * *Pseudomonas*
           * [*Pseudomonas aeruginosa*](./Pseudomonas-aeruginosa)
+      * Morganellaceae
+        * [*Proteus*](./Proteus)
+          * [*Proteus mirabilis*](./Proteus-mirabilis)
   * [Verrucomicrobiota](./Verrucomicrobiota)
     * Akkermansiaceae
       * *Akkermansia*

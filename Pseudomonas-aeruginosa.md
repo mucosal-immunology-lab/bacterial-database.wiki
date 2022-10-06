@@ -25,6 +25,7 @@
       - [Antibiotic resistance](#antibiotic-resistance)
       - [Quorum-sensing regulation](#quorum-sensing-regulation)
   - [Biological information](#biological-information)
+    - [Detection](#detection)
 
 ## Overview
 
@@ -145,3 +146,17 @@ Overproduction of alginate, a polymer of D-mannuronate and L-glucuronate, enable
 </div>
 
 ## Biological information
+
+### Detection
+
+*Pseudomonas aeruginosa* is a relatively ubiquitous microorganism in the environment, however it is also an adaptable pathogen in mammals and plants for example. It is usually associated with infection in humans, however low numbers may be detected outside of a disease-context. 
+
+In humans, it has been detected in:
+
+* **Airways**: it is typically found in cystic fibrosis patients, and can be detected in pneumonia. An underlying condition such as cystic fibrosis or bronchiectasis predisposes patients to respiratory infections.
+* **Urine**: it can be present in cases of urosepsis.
+* **Blood**: *Pseudomonas* infections can lead to bacteraemia.
+* **Skin**: outside of environmental exposure, it can be found in conditions such as folliculitis, green nail, or hot foot syndromes associated with recreational exposure to water soures such as hot tubs or swimming pools.
+* **Burn and wound sites**: can cause infection, including secondary infection of burn sites.
+* **Joints**: it can be present in some cases of septic arthritis, especially in smaller joints.
+* **Ears**: it can cause inflammation and swelling of the outer ear canal in cases of otitis externa (also known as *Swimmer's ear*). Particularly in diabetic or immune compromised individuals, this may manifest as severe, potentially life-threatening malignant otitis externa.
