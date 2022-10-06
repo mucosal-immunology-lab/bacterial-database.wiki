@@ -15,9 +15,19 @@
 
 ## Table of Contents
 
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Detection](#detection)
+    - [Crohn's disease](#crohns-disease)
+    - [Parkinson's disease](#parkinsons-disease)
+    - [Kidney stones and catheter infections](#kidney-stones-and-catheter-infections)
+  - [See also](#see-also)
+
 ## Overview
 
+*Proteus mirabilis* are Gram-negative, facultatively anaerobic, rod-shaped bacterium that is widely distributed in soil and water. It is responsible for 90% of *Proteus* infections in humans, and is most frequently associated with infections of the urinary tract, especially in complicated or catheter-associated urinary tract infections. *Proteus* species can also cause wound infections, sepsis, and pneumonia, mostly in hospitalised patients.
 
+*P. mirabilis* can migrate across the surface of solid media or devices using a type of cooperative group motility known as swarming. It also produces high levels of urease (which hydrolyses urea to ammonia), making urine more alkaline &ndash; if left untreated, this can lead to the formation of crystals of struvite, calcium carbonate, and apatite, which can result in kidney stones. 
 
 ## Biological information
 
@@ -51,7 +61,7 @@ At 8 and 16 days post-administration with *P. mirabilis*, there was severe damag
 
 *P. mirabilis* produces LPS, and high levels were observed by day 16 post-administration in both the faeces and serum [(Choi 2018)](https://pubmed.ncbi.nlm.nih.gov/29352191/). This coincided with reduced protein levels of occludin (a colonic tight junction protein), alongside increased levels of inflammatory cytokine TNF&alpha; in the colon and colonic expression of TLR4 (an LPS binding receptor). This points towards *P. mirabilis*-derived LPS causing colonic pathologies including epithelial barrier disruption and inflammation.
 
-* Intra-rectal injection of purified *P. mirabilis* LPS induced activation of microglia in the nigrostrital regions of the brain, but not the hippocampus or cortex.
+* Intra-rectal injection of purified *P. mirabilis* LPS induced activation of microglia in the nigrostriatal regions of the brain, but not the hippocampus or cortex.
 
 Concurrent upregulation of &alpha;-synuclein has been reported in enteric neurons and dopaminergic neurons [(Gold 2013)](https://pubmed.ncbi.nlm.nih.gov/23362176/)[(Natale 2011)](https://pubmed.ncbi.nlm.nih.gov/21951862/), and &alpha;-synuclein from enteric neurons can move into the substantia nigra via the vagus nerve in animal models [(Holmqvist 2014)](https://pubmed.ncbi.nlm.nih.gov/25296989/)[(Pan-Montojo 2012)](https://pubmed.ncbi.nlm.nih.gov/23205266/). Aggregation of &alpha;-synuclein is immunoreactive, and can cause neuroinflammation and dopaminergic neuronal cell death.
 
@@ -62,6 +72,17 @@ Concurrent upregulation of &alpha;-synuclein has been reported in enteric neuron
 
 <kbd>Adapted from [(Choi 2018)](https://pubmed.ncbi.nlm.nih.gov/29352191/)</kbd>
 </div>
+
+### Kidney stones and catheter infections
+
+The urease activity of *P. mirabilis* catalyses the hydrolysis of urea to ammonia (NH<sub>3</sub>), which makes urine more alkaline. This increased alkalinity can lead to crystalisation of struvite, calcium carbonate, and apatite, which can result in kidney stones and crystalline deposits on catheters [(Norsworthy 2016)](https://pubmed.ncbi.nlm.nih.gov/28017513/)[(Armbruster 2018)](https://pubmed.ncbi.nlm.nih.gov/29424333/). 
+
+*P. mirabilis* colonisation of a catheter can occur within 15 minutes post-inoculation, and as the adherent bacteria grow and divide into microcolonies, the pH rises, which leads to formation of crystals and further facilitation of bacterial adherence to the catheter [(Norsworthy 2016)](https://pubmed.ncbi.nlm.nih.gov/28017513/).
+
+*P. mirabilis* is strongly indicated in the formation of bacterial infection-induced kidney stone formation &ndash; *Proteus* species have been isolated in 70% of these cases [(Prywer 2017)](https://pubmed.ncbi.nlm.nih.gov/27804881/).
+
+* Transurethral inoculation of mice with a wild-type *P. mirabilis* strain resulted in formation of stones in 31% (12/39) of mice by 1 week, and 40% (8/20) by 2 weeks &ndash; no stone formation was observed when mice when inoculated with a urease-negative *P. mirabilis* strain (0/38) [(Johnson 1993)](https://pubmed.ncbi.nlm.nih.gov/8514376/).
+* *P. mirabilis* can be found within these stones, which could lead to reinfection after antibiotic treatment.
 
 ## See also
 

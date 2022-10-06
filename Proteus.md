@@ -14,6 +14,12 @@
 
 ## Table of Contents
 
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Detection](#detection)
+    - [Crohn's disease](#crohns-disease)
+  - [See also](#see-also)
+
 ## Overview
 
 *Proteus* species are widely distributed in the environment, are opportunistic mammalian pathogens, and cause food spoilage (raw meat, seafood, vegetables, canned food, and dairy). *Proteus* strains are able to grow in temperatures from 10&deg;C &ndash; 43&deg;C (optimal, 25&deg;C), with swarming motility occuring between 20 &ndash; 37&deg;C. 
@@ -23,8 +29,6 @@ Members of this genus are commonly implicated in urinary tract infections, as we
 *Proteus mirabilis* is the main causative genus in human infections. About 25% of people harbour *P. mirabilis* in the intestine [(Wang 2014)](https://www.sciencedirect.com/science/article/pii/B9780123786128001086).
 
 The cells are 0.4 &ndash; 0.8 &mu;m in diameter and 1.0 &ndash; 3.0 &mu;m in length. They have a peritrichous flagella (i.e. at both heads and along their length) to provide motility.
-
-
 
 ## Biological information
 
