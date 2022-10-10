@@ -1,7 +1,11 @@
   * [Home](./Home)
   * Actinobacteria
+    * Eggerthellaceae
+      * *Adlercreutzia*
+        * [*Adlercreutzia equolifaciens*](./Adlercreutzia-equolifaciens)
     * Microbacteriaceae
       * [*Curtobacterium*](./Curtobacterium)
+        * [*Curtobacterium flaccumfaciens*](./Curtobacterium-flaccumfaciens)
   * Bacillota (Firmicutes)
     * Erysipelotrichaceae
       * *Faecalibaculum*
