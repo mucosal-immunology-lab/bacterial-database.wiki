@@ -39,7 +39,7 @@ The patient (30-year history of cigarette smoking) was experiencing haemoptysis 
 *Olsenella* has been identified as increased in the stool of Parkinson's disease (PD) patients compared to healthy controls [(Romo-Vaquero 2022)](https://pubmed.ncbi.nlm.nih.gov/35611932/).
 
 <div align="center">
-<img src="./assets/olsenella/healthy-vs-parkinsons.png" width=75%>
+<img src="./assets/olsenella/healthy-vs-parkinsons.jpeg" width=75%>
 
 <kbd>[(Romo-Vaquero 2022)](https://pubmed.ncbi.nlm.nih.gov/35611932/)</kbd>
 </div>
