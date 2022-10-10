@@ -15,6 +15,13 @@
 
 ## Table of Contents
 
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Detection](#detection)
+    - [Metabolism of polyphenolic compounds](#metabolism-of-polyphenolic-compounds)
+    - [Equol production](#equol-production)
+    - [Dietary fat and blueberry polyphenol extract](#dietary-fat-and-blueberry-polyphenol-extract)
+
 ## Overview
 
 *Adlercreutzia equolifaciens* are Gram-positive, non-spore-forming, non-motile coccobacilli, measuring 0.6 &ndash; 0.7 &mu;m in diameter and 1.5 &ndash; 2.7 &mu;m in length. The type strain (FJC-B9<sup>T</sup>) was isolated from the faeces of a healthy human. *A. equolifaciens* is capable of metabolising isoflavones to equol. It is a lowly abundant microorganism, but is commonly observed.
