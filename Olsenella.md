@@ -36,12 +36,10 @@ The patient (30-year history of cigarette smoking) was experiencing haemoptysis 
 
 ### Parkinson's disease
 
-*Olsenella* has been identified as increased in the stool of Parkinson's disease (PD) patients compared to healthy controls [(Romo-Vaquero 2022)](https://pubmed.ncbi.nlm.nih.gov/35611932/).
+*Olsenella* has been identified as increased in the stool of Parkinson's disease (PD) patients compared to healthy controls [(Romo-Vaquero 2022)](https://pubmed.ncbi.nlm.nih.gov/35611932/). It was not however differentially abundant when comparing mild and severe forms of PD. Interestingly, a previous study showed correlations between serum p-cresol levels in PD patients, *Olsenella* (a p-cresol producer), and firmer stool consistency and constipation. However, as in this study, these factors were not linked with PD severity [(Cirstea 2020)](https://pubmed.ncbi.nlm.nih.gov/32357258/).
 
 <div align="center">
 <img src="./assets/olsenella/healthy-vs-parkinsons.jpeg" width=75%>
 
 <kbd>[(Romo-Vaquero 2022)](https://pubmed.ncbi.nlm.nih.gov/35611932/)</kbd>
 </div>
-
-*Olsenella* was not however differentially abundant when comparing mild and severe forms of PD. Interestingly, a previous study showed correlations between serum p-cresol levels in PD patients, *Olsenella* (a p-cresol producer), and firmer stool consistency and constipation. However, as in this study, these factors were not linked with PD severity [(Cirstea 2020)](https://pubmed.ncbi.nlm.nih.gov/32357258/).
