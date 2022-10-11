@@ -75,11 +75,15 @@ This suggests that *F. plautii* inhibits T<sub>H</sub>2 responses by instead act
 
 #### 3-Hydroxypropanal (reuterin)
 
+<kbd>Production of 3-HPA is associated with health benefits and has broad-spectum bacteriocin activity.</kbd>
+
 Gut bacteria harbouring glycerol/diol dehydratases encoded by the *pduCDE* genes, including food microbes and gut commensals such *Limosilactobacillus reuteri*, *Anaerobutyricum hallii*, *F. plautii*, and *Blautia obeum* metabolise glycerol and produce 3-hydroxypropanal (3-HPA; reuterin) during growth [(Garcia 2022)](https://pubmed.ncbi.nlm.nih.gov/36116084/). 3-HPA exists in equilibrium with hydrate and dimer, and can be further metabolised to 1,3-propanediol (1,3-PD), comprising the multicomponent reuterin system [(Engels 2016)](https://pubmed.ncbi.nlm.nih.gov/27819285/). 
 
 3-HPA has broad-spectrum antibiotic (bacteriocin) activity, and its production in the gut has been associated with beneficial effects, such as suppression of colorectal carcinogenesis [(Bell 2022)](https://pubmed.ncbi.nlm.nih.gov/34951957/). Its antibiotic effects come from disruption of intracellular redox balance and protein modification, and it inhibits growth of Gram-positive and Gram-negative bacteria, yeasts, molds, and protozoa [(Vollenweider 2003)](https://pubmed.ncbi.nlm.nih.gov/14669058/)[(Vollenweider 2010)](https://pubmed.ncbi.nlm.nih.gov/20845960/).
 
 #### Acrolein
+
+<kbd>Acrolein has cytotoxic effects and can damage intestinal epithelium and reduce barrier function.</kbd>
 
 Under physiological conditions, 3-HPA also dehydrates to acrolein. Acrolein also has antimicrobial activity as a result of its high reactivity as a chemical electrophile which allows it to covalently bind to cellular nucleophiles including DNA and proteins &ndash; this can give rise to toxic and mutagenic responses in exposed human cells [(Marques 2021)](https://pubmed.ncbi.nlm.nih.gov/33248467/)[(Moghe 2015)](https://pubmed.ncbi.nlm.nih.gov/25628402/)[(Wang 2012)](https://pubmed.ncbi.nlm.nih.gov/22275365/)[(Yang 2002)](https://pubmed.ncbi.nlm.nih.gov/12427046/).
 
