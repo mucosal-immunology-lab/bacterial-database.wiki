@@ -19,6 +19,9 @@
     * [Lactobacillaceae](./Lactobacillaceae)
       * [*Lactobacillus*](./Lactobacillus)
         * [*Lactobacillus murinus*](./Lactobacillus-murinus)
+    * Oscillospiraceae
+      * *Flavonifractor*
+        * [*Flavonifractor plautii*](./Flavonifractor-plautii)
     * Turicibacteraceae
       * [*Turicibacter*](./Turicibacter)
         * [*Turicibacter sanguinis*](./Turicibacter-sanguinis)
