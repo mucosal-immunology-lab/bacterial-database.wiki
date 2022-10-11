@@ -70,3 +70,23 @@ Ovalbumin (OVA)-sensitised BALB/c mice were treated by oral gavage with either 2
 Further, mice given *F. plautii* showed increased differentiation to CD103<sup>+</sup> DC and Foxp3<sup>+</sup> T cells among splenocytes and T and DC cells in the MLN. CD103<sup>+</sup> are important for mucosal immune homeostasis [(Ruane 2011)](https://pubmed.ncbi.nlm.nih.gov/22566815/).
 
 This suggests that *F. plautii* inhibits T<sub>H</sub>2 responses by instead activating T<sub>reg</sub> and T<sub>H</sub>1 cells &ndash; it has been previously reported that T<sub>reg</sub> cells are induced and T<sub>H</sub>2 responses are suppressed in cases where there are increased CD103<sup>+</sup> DCs tolerant to the Gram-positive bacteria *Bifidobacterium*, *Lactobacillus rhamnosus* GG and *F. plautii* [(Fu 2017)](https://pubmed.ncbi.nlm.nih.gov/29176981/)[(Zhang 2018)](https://pubmed.ncbi.nlm.nih.gov/30097177/). In the case of *L. rhamnosus* GG, its administration was protective against OVA-induced airway inflammation through expansion of mesenteric CD103<sup>+</sup> DCs and accumulation of airway and intestinal mucosal T<sub>reg</sub> cells [(Zhang 2018)](https://pubmed.ncbi.nlm.nih.gov/30097177/).
+
+### Glycerol metabolism to DNA-reactive acrolein (reuterin system)
+
+#### 3-Hydroxypropanal (reuterin)
+
+Gut bacteria harbouring glycerol/diol dehydratases encoded by the *pduCDE* genes, including food microbes and gut commensals such *Limosilactobacillus reuteri*, *Anaerobutyricum hallii*, *F. plautii*, and *Blautia obeum* metabolise glycerol and produce 3-hydroxypropanal (3-HPA; reuterin) during growth [(Garcia 2022)](https://pubmed.ncbi.nlm.nih.gov/36116084/). 3-HPA exists in equilibrium with hydrate and dimer, and can be further metabolised to 1,3-propanediol (1,3-PD), comprising the multicomponent reuterin system [(Engels 2016)](https://pubmed.ncbi.nlm.nih.gov/27819285/). 
+
+3-HPA has broad-spectrum antibiotic (bacteriocin) activity, and its production in the gut has been associated with beneficial effects, such as suppression of colorectal carcinogenesis [(Bell 2022)](https://pubmed.ncbi.nlm.nih.gov/34951957/). Its antibiotic effects come from disruption of intracellular redox balance and protein modification, and it inhibits growth of Gram-positive and Gram-negative bacteria, yeasts, molds, and protozoa [(Vollenweider 2003)](https://pubmed.ncbi.nlm.nih.gov/14669058/)[(Vollenweider 2010)](https://pubmed.ncbi.nlm.nih.gov/20845960/).
+
+#### Acrolein
+
+Under physiological conditions, 3-HPA also dehydrates to acrolein. Acrolein also has antimicrobial activity as a result of its high reactivity as a chemical electrophile which allows it to covalently bind to cellular nucleophiles including DNA and proteins &ndash; this can give rise to toxic and mutagenic responses in exposed human cells [(Marques 2021)](https://pubmed.ncbi.nlm.nih.gov/33248467/)[(Moghe 2015)](https://pubmed.ncbi.nlm.nih.gov/25628402/)[(Wang 2012)](https://pubmed.ncbi.nlm.nih.gov/22275365/)[(Yang 2002)](https://pubmed.ncbi.nlm.nih.gov/12427046/).
+
+Mice exposed to acrolein (5 mg/kg body weight &ndash; 3 times with 12 hour spacings) showed damage to the intestinal epithelial barrier, resulting in increased permeability and subsequent translocation of bacterial LPS into the circulation [(Chen 2017)](https://pubmed.ncbi.nlm.nih.gov/28935573/). It also caused downregulation and/or redistribution of tight junction proteins (zonula occludens-1, occludin, and claudin-1) in addition to endoplasmic reticulum stress-mediated epithelial cell death [(Chen 2017)](https://pubmed.ncbi.nlm.nih.gov/28935573/).
+
+<div align="center">
+<img src="./assets/flavonifractor/reuterin-pathway.jpeg" width=75%>
+
+<kbd>[(Garcia 2022)](https://pubmed.ncbi.nlm.nih.gov/36116084/)</kbd>
+</div>
