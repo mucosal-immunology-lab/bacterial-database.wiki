@@ -15,6 +15,15 @@
 
 ## Table of Contents
 
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Detection](#detection)
+    - [DSS-induced acute colitis](#dss-induced-acute-colitis)
+    - [OVA-sensitised allergy model](#ova-sensitised-allergy-model)
+    - [Glycerol metabolism to DNA-reactive acrolein (reuterin system)](#glycerol-metabolism-to-dna-reactive-acrolein-reuterin-system)
+      - [3-Hydroxypropanal (reuterin)](#3-hydroxypropanal-reuterin)
+      - [Acrolein](#acrolein)
+
 ## Overview
 
 *Flavonifractor plautii* are Gram-positive (Gram-variable after staining), motile bacteria. Spore production is variable, but the spore-producing gene *spo0A* is present. They appear as straight or slightly curved rods, ranging from 2 &ndash; 10 &mu;m in length, either singly or in pairs. Cells can appear fusiform (wide in the middle, tapering off at both ends).
