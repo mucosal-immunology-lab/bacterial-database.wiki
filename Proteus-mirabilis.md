@@ -49,7 +49,7 @@ A number of gamma-Proteobacteria &ndash; notably the *original* Enterobacteriace
 
 In a mouse model of PD (induced by [MPTP](https://en.wikipedia.org/wiki/MPTP), MPTP/[probenecid](https://en.wikipedia.org/wiki/Probenecid), or [6-ODHA](https://en.wikipedia.org/wiki/Oxidopamine)), the numbers of *P. mirabilis* (via solid media culture) significantly increased, while *Escherichia* and *Klebsiella* abundance remained unaltered &ndash; in the MPTP model, the colony forming units (CFU) per gram increased to almost 50 CFU/g from less than 10 CFU/g in the controls [(Choi 2018)](https://pubmed.ncbi.nlm.nih.gov/29352191/).
 
-Administration of *P. mirabilis* at the pre-motor phase of PD exacerbated striatal dopaminergic neuronal damage, and induced motor deficits [(Choi 2018)](https://pubmed.ncbi.nlm.nih.gov/29352191/). Further, 5 days of treatment with *P. mirabilis* alone (without drug induction of PD) impaired motor function, while not impairing memory function. The distance travelled in an open field test was significantly reduced at both 8 and 16 days post-administration, although appeared to be potentially recovering.
+Administration of *P. mirabilis* (2 x 10<sup>8</sup> CFU/0.2 mL daily per mouse) at the pre-motor phase of PD exacerbated striatal dopaminergic neuronal damage, and induced motor deficits [(Choi 2018)](https://pubmed.ncbi.nlm.nih.gov/29352191/). Further, 5 days of treatment with *P. mirabilis* alone (without drug induction of PD) impaired motor function, while not impairing memory function. The distance travelled in an open field test was significantly reduced at both 8 and 16 days post-administration, although appeared to be potentially recovering.
 
 <div align="center">
     <img src="./assets/proteus/p-mirabilis-OFT.png" width=75%>
