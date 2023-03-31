@@ -40,12 +40,15 @@
         * [*Muribaculum intestinale*](./Muribaculum-intestinale)
   * Proteobacteria
     * gamma-Proteobacteria
-      * Pseudomonadaceae
-        * *Pseudomonas*
-          * [*Pseudomonas aeruginosa*](./Pseudomonas-aeruginosa)
+      * Pasteurellaceae
+        * *Haemophilus*
+          * [*Haemophilus influenzae*](./Haemophilus-influenzae)
       * Morganellaceae
         * [*Proteus*](./Proteus)
           * [*Proteus mirabilis*](./Proteus-mirabilis)
+      * Pseudomonadaceae
+        * *Pseudomonas*
+          * [*Pseudomonas aeruginosa*](./Pseudomonas-aeruginosa)
   * [Verrucomicrobiota](./Verrucomicrobiota)
     * Akkermansiaceae
       * *Akkermansia*
