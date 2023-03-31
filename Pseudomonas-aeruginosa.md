@@ -15,6 +15,8 @@
 
 ## Table of Contents
 
+- [*Pseudomonas aeruginosa*](#pseudomonas-aeruginosa)
+  - [Table of Contents](#table-of-contents)
   - [Overview](#overview)
     - [Pathogenesis](#pathogenesis)
       - [Adhesins](#adhesins)
@@ -26,6 +28,9 @@
       - [Quorum-sensing regulation](#quorum-sensing-regulation)
   - [Biological information](#biological-information)
     - [Detection](#detection)
+    - [Airway inflammation](#airway-inflammation)
+      - [Adhesin molecules stimulate IL-8 secretion](#adhesin-molecules-stimulate-il-8-secretion)
+      - [Increases in VEGF](#increases-in-vegf)
 
 ## Overview
 
@@ -160,3 +165,17 @@ In humans, it has been detected in:
 * **Burn and wound sites**: can cause infection, including secondary infection of burn sites.
 * **Joints**: it can be present in some cases of septic arthritis, especially in smaller joints.
 * **Ears**: it can cause inflammation and swelling of the outer ear canal in cases of otitis externa (also known as *Swimmer's ear*). Particularly in diabetic or immune compromised individuals, this may manifest as severe, potentially life-threatening malignant otitis externa.
+
+### Airway inflammation
+
+#### Adhesin molecules stimulate IL-8 secretion
+
+Binding of *P. aeruginosa* surface molecules such as pilin and flagellin to their receptors on respiratory epithelial cells results in the production of the neutrophil chemoattractant IL-8 [(DiMango 1995)](https://pubmed.ncbi.nlm.nih.gov/7593606/). Non-piliated mutants show decreased binding to respiratory epithelial cells, and stimulate far less IL-8 production.
+
+Related to this, *P. aeruginosa* type IV pilin binds to asialylated glycolipids which are increased in cystic fibrosis (CF) due to limited acidification within the trans Golgi and subsequent diminished sialylation of cell glycoconjugates. As such, *Pseudmonas* pilin binds to the increased asialoGM1 found on CF epithelial cells, but not the predominantly sialylated form found on normal cells [(Saiman 1993)](https://pubmed.ncbi.nlm.nih.gov/8104958/)[(Barasch 1991)](https://pubmed.ncbi.nlm.nih.gov/1712081/).
+
+#### Increases in VEGF
+
+*P. aeruginosa* supernatant *in vitro* or persistent PAO1 infection *in vivo* results in marked increases in vascular endothelial growth factor (VEGF) production by airway epithelial cells and stimultion of peribronchial angiogenesis [(Martin 2011)](https://pubmed.ncbi.nlm.nih.gov/21436353/). Addition of epidermal growth factor receptor (EGFR) inhibitors reduced VEGF synthesis and reduced the increase in small peribronchial vessels in female C57/BL6 mice.
+
+The correct balance here is essential however. It has also been observed that VEGF expression by type II alveolar epithelial cells is necessary in providing adequate host defence in response to bacterial infection. In VEGF-deficient lungs, increased levels of PAO1 and pro-inflammatory cytokines (TNF&alpha; and IL-6) were detected 24 hours after bacterial administration compared to control lungs [(Breen 2013)](https://pubmed.ncbi.nlm.nih.gov/22718316/). Lipid metabolism in the type II cells was somewhat altered, with decreases in sphingomylein content, choline phosphate cytidylyltransferase (CCT) mRNA, and surfactant protein D.

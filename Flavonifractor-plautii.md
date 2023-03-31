@@ -15,6 +15,8 @@
 
 ## Table of Contents
 
+- [*Flavonifractor plautii*](#flavonifractor-plautii)
+  - [Table of Contents](#table-of-contents)
   - [Overview](#overview)
   - [Biological information](#biological-information)
     - [Detection](#detection)
@@ -23,6 +25,7 @@
     - [Glycerol metabolism to DNA-reactive acrolein (reuterin system)](#glycerol-metabolism-to-dna-reactive-acrolein-reuterin-system)
       - [3-Hydroxypropanal (reuterin)](#3-hydroxypropanal-reuterin)
       - [Acrolein](#acrolein)
+
 
 ## Overview
 
@@ -37,6 +40,8 @@ Colonies are minute, circular, convex, grey or white, and non-haemolytic. Major 
 ## Biological information
 
 ### Detection
+
+*Flavonifractor plautii* is a commensal bacterium that is typically found in the gut microbiota of humans and animals. As a commensal, it has a mutually beneficial relationship with its host, and its presence is generally considered to be beneficial for host health.
 
 *F. plautii* have been isolated from normal faecal flora, blood, intra-abdominal pus, and infected soft tissues [(Carlier 2010)](https://pubmed.ncbi.nlm.nih.gov/19654357/).
 
@@ -86,7 +91,7 @@ This suggests that *F. plautii* inhibits T<sub>H</sub>2 responses by instead act
 
 <kbd>Production of 3-HPA is associated with health benefits and has broad-spectum bacteriocin activity.</kbd>
 
-Gut bacteria harbouring glycerol/diol dehydratases encoded by the *pduCDE* genes, including food microbes and gut commensals such *Limosilactobacillus reuteri*, *Anaerobutyricum hallii*, *F. plautii*, and *Blautia obeum* metabolise glycerol and produce 3-hydroxypropanal (3-HPA; reuterin) during growth [(Garcia 2022)](https://pubmed.ncbi.nlm.nih.gov/36116084/). 3-HPA exists in equilibrium with hydrate and dimer, and can be further metabolised to 1,3-propanediol (1,3-PD), comprising the multicomponent reuterin system [(Engels 2016)](https://pubmed.ncbi.nlm.nih.gov/27819285/). 
+Gut bacteria harbouring glycerol/diol dehydratases encoded by the *pduCDE* genes, including food microbes and gut commensals such as *Limosilactobacillus reuteri*, *Anaerobutyricum hallii*, *F. plautii*, and *Blautia obeum* metabolise glycerol and produce 3-hydroxypropanal (3-HPA; reuterin) during growth [(Garcia 2022)](https://pubmed.ncbi.nlm.nih.gov/36116084/). 3-HPA exists in equilibrium with alongside its hydrate and dimer forms, and can be further metabolised to 1,3-propanediol (1,3-PD), comprising the multicomponent reuterin system [(Engels 2016)](https://pubmed.ncbi.nlm.nih.gov/27819285/). 
 
 3-HPA has broad-spectrum antibiotic (bacteriocin) activity, and its production in the gut has been associated with beneficial effects, such as suppression of colorectal carcinogenesis [(Bell 2022)](https://pubmed.ncbi.nlm.nih.gov/34951957/). Its antibiotic effects come from disruption of intracellular redox balance and protein modification, and it inhibits growth of Gram-positive and Gram-negative bacteria, yeasts, molds, and protozoa [(Vollenweider 2003)](https://pubmed.ncbi.nlm.nih.gov/14669058/)[(Vollenweider 2010)](https://pubmed.ncbi.nlm.nih.gov/20845960/).
 

@@ -15,10 +15,13 @@
 
 ## Table of Contents
 
+- [*Faecalibaculum rodentium*](#faecalibaculum-rodentium)
+  - [Table of Contents](#table-of-contents)
   - [Overview](#overview)
   - [Biological information](#biological-information)
     - [Tumourigenesis](#tumourigenesis)
     - [Dietary Fat](#dietary-fat)
+    - [Intestinal epithelial homeostasis](#intestinal-epithelial-homeostasis)
 
 ## Overview
 
@@ -37,3 +40,15 @@ There is only a single recognised species belonging to this genus is *Faecalibac
 <kbd>Decreased in high-fat diets.</kbd>
 
 Decreased *Faecalibaculum* has been observed following an isocaloric high-fat diet (20% carbohydrate, 20% protein, 60% fat) for 14 weeks compared to a low-fat, high-carbohydrate diet (70% carbohydrate, 20% protein, 10% fat), however fibre was also increased in the high-fat diet (67g/kg vs. 48g/kg)[(Wang 2020)](https://pubmed.ncbi.nlm.nih.gov/33092019/).
+
+### Intestinal epithelial homeostasis
+
+<kbd>Involvement in a retinoic acid-eosinophil-interferon-gamma-dependent circuit modulates duodenal epithelial homeostasis</kbd>
+
+<div align="center">
+<img src="./assets/faecalibaculum-rodentium/retinoic_acid.jpg" width=50%>
+
+<kbd>[(Cao 2022)](https://www.sciencedirect.com/science/article/pii/S1931312822003614)</kbd>
+</div>
+
+Using single-cell RNA sequencing of duodenal IECs under germ-free (GF) and different conventional microbiota compositions, it was shown that specific microbiota members including *F. rodentium* alter epithelial homeostasis by increasing epithelial turnover rate, crypt proliferation, and major histocompatibility complex class II (MHCII) expression. *F. rodentium* decreases enterocyte expression of retinoic-acid-producing enzymes Adh1, Aldh1a1, and Rdh7, reducing retinoic acid signaling required to maintain certain intestinal eosinophil populations. Eosinophils suppress intraepithelial-lymphocyte-mediated production of interferon-γ that regulates epithelial cell function. The authors describe this as a retinoic acid-eosinophil-interferon-γ-dependent circuit by which the microbiota is able to modulate duodenal epithelial homeostasis [(Cao 2022)](https://www.sciencedirect.com/science/article/pii/S1931312822003614).
